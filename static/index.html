@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ContentGen — Создание контента</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="sidebar-brand">🎬 <span>ContentGen</span></div>
+    <nav class="sidebar-nav">
+      <a href="#/characters" data-page="characters">🧑‍⚕️ Персонажи</a>
+      <a href="#/scripts" data-page="scripts">✍️ Сценарии</a>
+      <a href="#/videos" data-page="videos">🎬 Сборка видео</a>
+      <a href="#/publish" data-page="publish" class="soon">🚀 Публикация <em>скоро</em></a>
+    </nav>
+    <div class="sidebar-footer">
+      <span id="claude-status" class="badge">Claude: …</span>
+    </div>
+  </aside>
+  <main id="view"></main>
+</div>
+<div id="toast"></div>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
